@@ -1,0 +1,24 @@
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.deps.json
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.pdb
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\refint\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.pdb
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net8.0\ref\CryptoCore.dll
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.deps.json
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.dll
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\bin\Debug\net8.0\CryptoCore.pdb
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.csproj.AssemblyReference.cache
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.AssemblyInfoInputs.cache
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.AssemblyInfo.cs
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.csproj.CoreCompileInputs.cache
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.dll
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\refint\CryptoCore.dll
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\CryptoCore.pdb
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\CryptoCore\obj\Debug\net8.0\ref\CryptoCore.dll

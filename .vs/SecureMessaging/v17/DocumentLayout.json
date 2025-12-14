@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|solutionrelative:secureclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|solutionrelative:secureserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|solutionrelative:secureclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureserver\\models\\messagepacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|solutionrelative:secureserver\\models\\messagepacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureclient\\services\\clientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|solutionrelative:secureclient\\services\\clientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB14705A-9A4A-4C6E-BA71-45809C19656B}|CryptoCore\\CryptoCore.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\cryptocore\\desencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB14705A-9A4A-4C6E-BA71-45809C19656B}|CryptoCore\\CryptoCore.csproj|solutionrelative:cryptocore\\desencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB14705A-9A4A-4C6E-BA71-45809C19656B}|CryptoCore\\CryptoCore.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\cryptocore\\lsbsteganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB14705A-9A4A-4C6E-BA71-45809C19656B}|CryptoCore\\CryptoCore.csproj|solutionrelative:cryptocore\\lsbsteganography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureserver\\services\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|solutionrelative:secureserver\\services\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureserver\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9294032-4042-4678-9292-795ECFB7F20E}|SecureServer\\SecureServer.csproj|solutionrelative:secureserver\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|c:\\users\\muhammed g\u00FCm\u00FC\u015F\\source\\repos\\securemessaging\\secureclient\\models\\messagepacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|solutionrelative:secureclient\\models\\messagepacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\secureclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{599F269D-C8F3-417B-922B-EC06BEF3F083}|SecureClient\\SecureClient.csproj|solutionrelative:secureclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MessagePacket.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Models\\MessagePacket.cs",
+              "RelativeDocumentMoniker": "SecureClient\\Models\\MessagePacket.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Models\\MessagePacket.cs",
+              "RelativeToolTip": "SecureClient\\Models\\MessagePacket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:10:26.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SecureServer\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Models\\User.cs",
+              "RelativeToolTip": "SecureServer\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:12:34.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServerManager.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Services\\ServerManager.cs",
+              "RelativeDocumentMoniker": "SecureServer\\Services\\ServerManager.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Services\\ServerManager.cs",
+              "RelativeToolTip": "SecureServer\\Services\\ServerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:48:23.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LsbSteganography.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\CryptoCore\\LsbSteganography.cs",
+              "RelativeDocumentMoniker": "CryptoCore\\LsbSteganography.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\CryptoCore\\LsbSteganography.cs",
+              "RelativeToolTip": "CryptoCore\\LsbSteganography.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwDUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:11:39.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DesEncryption.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\CryptoCore\\DesEncryption.cs",
+              "RelativeDocumentMoniker": "CryptoCore\\DesEncryption.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\CryptoCore\\DesEncryption.cs",
+              "RelativeToolTip": "CryptoCore\\DesEncryption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:11:37.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientManager.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Services\\ClientManager.cs",
+              "RelativeDocumentMoniker": "SecureClient\\Services\\ClientManager.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Services\\ClientManager.cs",
+              "RelativeToolTip": "SecureClient\\Services\\ClientManager.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T13:35:35.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MessagePacket.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Models\\MessagePacket.cs",
+              "RelativeDocumentMoniker": "SecureServer\\Models\\MessagePacket.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Models\\MessagePacket.cs",
+              "RelativeToolTip": "SecureServer\\Models\\MessagePacket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:49:20.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Form1.cs",
+              "RelativeDocumentMoniker": "SecureClient\\Form1.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Form1.cs",
+              "RelativeToolTip": "SecureClient\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T13:14:53.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Program.cs",
+              "RelativeDocumentMoniker": "SecureServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureServer\\Program.cs",
+              "RelativeToolTip": "SecureServer\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:47:54.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Program.cs",
+              "RelativeDocumentMoniker": "SecureClient\\Program.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Program.cs",
+              "RelativeToolTip": "SecureClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T12:59:26.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Form1.cs",
+              "RelativeDocumentMoniker": "SecureClient\\Form1.cs",
+              "ToolTip": "C:\\Users\\Muhammed G\u00FCm\u00FC\u015F\\source\\repos\\SecureMessaging\\SecureClient\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SecureClient\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:18:31.66Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

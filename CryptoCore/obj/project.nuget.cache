@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "SJnAbtu4MEw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Muhammed Gümüş\\source\\repos\\SecureMessaging\\CryptoCore\\CryptoCore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Muhammed Gümüş\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Muhammed Gümüş\\.nuget\\packages\\system.drawing.common\\8.0.0\\system.drawing.common.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

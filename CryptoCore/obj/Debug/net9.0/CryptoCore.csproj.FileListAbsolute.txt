@@ -1,0 +1,12 @@
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net9.0\CryptoCore.deps.json
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net9.0\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\bin\Debug\net9.0\CryptoCore.pdb
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\refint\CryptoCore.dll
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\CryptoCore.pdb
+C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\CryptoCore\obj\Debug\net9.0\ref\CryptoCore.dll

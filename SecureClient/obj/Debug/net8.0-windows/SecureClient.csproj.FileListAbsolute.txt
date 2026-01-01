@@ -38,3 +38,4 @@ C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureClient\obj\Debug\n
 C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureClient\obj\Debug\net8.0-windows\SecureClient.pdb
 C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureClient\obj\Debug\net8.0-windows\SecureClient.genruntimeconfig.cache
 C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureClient\obj\Debug\net8.0-windows\ref\SecureClient.dll
+C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureClient\obj\Debug\net8.0-windows\SecureClient.sourcelink.json

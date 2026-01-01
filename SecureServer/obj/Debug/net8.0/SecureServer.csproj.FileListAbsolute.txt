@@ -1,42 +1,24 @@
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.exe
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.deps.json
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.runtimeconfig.json
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.pdb
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\System.Drawing.Common.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\CryptoCore.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\bin\Debug\net8.0\CryptoCore.pdb
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.csproj.AssemblyReference.cache
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.AssemblyInfoInputs.cache
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.AssemblyInfo.cs
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.csproj.CoreCompileInputs.cache
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureSe.1F4C3884.Up2Date
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\refint\SecureServer.dll
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.pdb
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.genruntimeconfig.cache
-C:\Users\admin\OneDrive\Masaüstü\SecureMessaging\SecureMessaging\SecureServer\obj\Debug\net8.0\ref\SecureServer.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.exe
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.deps.json
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.runtimeconfig.json
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\SecureServer.pdb
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\System.Drawing.Common.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\CryptoCore.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\bin\Debug\net8.0\CryptoCore.pdb
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.csproj.AssemblyReference.cache
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.AssemblyInfoInputs.cache
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.AssemblyInfo.cs
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.csproj.CoreCompileInputs.cache
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureSe.1F4C3884.Up2Date
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\refint\SecureServer.dll
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.pdb
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\SecureServer.genruntimeconfig.cache
-C:\Users\Muhammed Gümüş\source\repos\SecureMessaging\SecureServer\obj\Debug\net8.0\ref\SecureServer.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/SecureServer
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/SecureServer.deps.json
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/SecureServer.runtimeconfig.json
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/SecureServer.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/SecureServer.pdb
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/System.Drawing.Common.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/CryptoCore.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/bin/Debug/net8.0/CryptoCore.pdb
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.csproj.AssemblyReference.cache
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.AssemblyInfoInputs.cache
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.AssemblyInfo.cs
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.csproj.CoreCompileInputs.cache
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.sourcelink.json
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.csproj.CopyComplete
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/refint/SecureServer.dll
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.pdb
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/SecureServer.genruntimeconfig.cache
+/mnt/c/Users/Muhammed Gümüş/source/repos/SecureMessaging/SecureServer/obj/Debug/net8.0/ref/SecureServer.dll

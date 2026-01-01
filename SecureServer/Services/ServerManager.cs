@@ -31,7 +31,27 @@ namespace SecureServer.Services
             }
             catch (Exception ex) { Console.WriteLine($"[FATAL] {ex.Message}"); }
         }
-
+        // ServerManager sınıfının içine ekle
+        public void ShowActiveUsers()
+        {
+            Console.WriteLine("\n--- Kayıtlı/Aktif Kullanıcılar ---");
+            lock (RegisteredUsers)
+            {
+                if (RegisteredUsers.Count == 0)
+                {
+                    Console.WriteLine("Hiçbir kullanıcı yok.");
+                }
+                else
+                {
+                    foreach (var user in RegisteredUsers)
+                    {
+                        // Mailbox'taki bekleyen mesaj sayısını da gösterelim (Madde 6-7 için kanıt olur)
+                        Console.WriteLine($"- Kullanıcı: {user.Key} | Bekleyen Mesaj: {user.Value.Mailbox.Count}");
+                    }
+                }
+            }
+            Console.WriteLine("----------------------------------\n");
+        }
         public void StopListening()
         {
             _isRunning = false;
@@ -129,7 +149,7 @@ namespace SecureServer.Services
                 catch (Exception ex)
                 {
                     Console.WriteLine($"[BMP ERROR] {ex.Message}");
-                    return ErrorPacket("Resim formatı geçersiz.");
+                    return ErrorPacket("Resim formatı geçersiz (Sunucu Hatası).");
                 }
             }
         }

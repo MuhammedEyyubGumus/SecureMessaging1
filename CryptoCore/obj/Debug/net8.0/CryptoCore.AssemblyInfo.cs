@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CryptoCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce6256bb60b3154c402d5281b884908d9e3612a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CryptoCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CryptoCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

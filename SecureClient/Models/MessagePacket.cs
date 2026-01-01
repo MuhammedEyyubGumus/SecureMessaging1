@@ -1,6 +1,7 @@
 ﻿using System;
 
 namespace SecureServer.Models 
+{ 
     public class MessagePacket
     {
         

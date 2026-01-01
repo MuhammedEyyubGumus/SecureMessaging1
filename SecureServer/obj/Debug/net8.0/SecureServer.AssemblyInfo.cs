@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SecureServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce6256bb60b3154c402d5281b884908d9e3612a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("SecureServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SecureServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
